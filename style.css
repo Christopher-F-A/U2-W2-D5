@@ -46,3 +46,23 @@ body {
   border-radius: 2px;
   border-color: darkgray;
 }
+
+.account-container {
+  max-width: 900px;
+}
+
+.account-link {
+  text-decoration: none;
+}
+
+.account-link:hover {
+  text-decoration: underline;
+}
+
+a {
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
