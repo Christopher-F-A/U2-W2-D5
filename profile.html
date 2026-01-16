@@ -13,10 +13,91 @@
     <link rel="stylesheet" href="./style.css" />
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet" />
   </head>
-  <body>
-    <header></header>
-    <main></main>
-    <footer></footer>
+
+  <body class="text-light">
+    <header>
+      <nav class="navbar navbar-dark px-3">
+        <a class="navbar-brand" href="./index.html">
+          <img src="./Netflix-assets/assets/netflix_logo.png" alt="Netflix" height="32" />
+        </a>
+      </nav>
+    </header>
+    <main class="container profile-container mt-5">
+      <!-- TITLE -->
+      <h1 class="mb-4">Edit Profile</h1>
+      <hr class="border-secondary" />
+
+      <!-- CONTENT -->
+      <div class="row mt-4 text-secondary">
+        <!-- AVATAR -->
+        <div class="col-12 col-md-3">
+          <div class="position-relative">
+            <img src="./Netflix-assets/assets/avatar.png" class="img-fluid" alt="Avatar" />
+            <i class="bi bi-pencil-fill avatar-edit-icon text-light"></i>
+          </div>
+        </div>
+
+        <!-- FORM -->
+        <div class="col-12 col-md-9">
+          <input type="text" class="form-control bg-secondary border-0 text-light mb-4" value="Christopher F. A." />
+
+          <div class="mb-4">
+            <label class="form-label fw-semibold">Language:</label>
+            <select class="form-select w-25 bg-black text-light border-light">
+              <option>English</option>
+              <option>Italian</option>
+            </select>
+          </div>
+
+          <hr class="border-secondary" />
+
+          <!-- MATURITY -->
+          <div class="mb-4">
+            <label class="form-label fw-semibold">Maturity Settings:</label>
+            <br />
+            <div class="bg-dark text-light px-3 py-1 d-inline-block small fw-semibold">ALL MATURITY RATINGS</div>
+            <p class="small mt-2">Show titles of all maturity ratings for this profile.</p>
+            <button style="width: 4.5rem" class="btn btn-outline-secondary btn-sm">EDIT</button>
+          </div>
+
+          <hr class="border-secondary" />
+
+          <!-- AUTOPLAY -->
+          <div class="mb-4">
+            <label class="form-label fw-semibold">Autoplay controls</label>
+
+            <div class="form-check mb-3">
+              <input
+                style="border-color: rgb(96, 96, 96); border-radius: 0px; background-color: #141414"
+                class="form-check-input mx-1"
+                type="checkbox"
+                checked
+              />
+              <label class="form-check-label small"> Autoplay next episode in a series on all devices. </label>
+            </div>
+
+            <div class="form-check">
+              <input
+                style="border-color: rgb(96, 96, 96); border-radius: 0px; background-color: #141414"
+                class="form-check-input mx-1"
+                type="checkbox"
+                checked
+              />
+              <label class="form-check-label small"> Autoplay previews while browsing on all devices. </label>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- BUTTONS -->
+      <hr class="border-secondary" />
+      <div class="d-flex justify-content-center gap-3 mt-4">
+        <button class="btn btn-light fw-bold px-4">SAVE</button>
+        <button class="btn btn-outline-secondary px-4">CANCEL</button>
+        <button class="btn btn-outline-secondary px-4">DELETE PROFILE</button>
+      </div>
+    </main>
+
     <script
       src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
       integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
