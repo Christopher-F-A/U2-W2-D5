@@ -5,3 +5,16 @@ body {
 .dropdown {
   color: rgb(255, 255, 255) !important;
 }
+
+.row img {
+  transition: transform 0.3s ease;
+}
+
+.row img:hover {
+  transform: scale(1.05);
+  z-index: 2;
+}
+
+.footer-netflix {
+  max-width: 600px;
+}
